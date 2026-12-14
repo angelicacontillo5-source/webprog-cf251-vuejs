@@ -3,13 +3,13 @@ const app = Vue.createApp({
     return {
       message: "CSS and Javascript in their own folder",
       manyFoods: [
-        { name: 'Burrito', url: 'img_burrito.svg' },
-        { name: 'Salad', url: 'img_salad.svg' },
-        { name: 'Cake', url: 'img_cake.svg' },
-        { name: 'Soup', url: 'img_soup.svg' },
-        { name: 'Fish', url: 'img_fish.svg' },
-        { name: 'Pizza', url: 'img_pizza.svg' },
-        { name: 'Rice', url: 'img_rice.svg' }
+        { name: 'Burrito', url: 'home/img_burrito.svg' },
+        { name: 'Salad', url: 'home/img_salad.svg' },
+        { name: 'Cake', url: 'home/img_cake.svg' },
+        { name: 'Soup', url: 'home/img_soup.svg' },
+        { name: 'Fish', url: 'home/img_fish.svg' },
+        { name: 'Pizza', url: 'home/img_pizza.svg' },
+        { name: 'Rice', url: 'home/img_rice.svg' }
       ]
     };
   }
